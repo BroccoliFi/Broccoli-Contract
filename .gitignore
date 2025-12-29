@@ -1,0 +1,13 @@
+.anchor
+.DS_Store
+target
+**/*.rs.bk
+node_modules
+test-ledger
+.yarn
+
+# Sensitive files
+*.env
+*.env.local
+fee-collector/config.py
+test-token-info.json
